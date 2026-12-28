@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/grammle.de.ico",
     "slug": "grammle-de",
     "status": "down",
-    "uptime": "99.44%",
-    "uptimeDay": "87.91%",
-    "uptimeWeek": "98.27%",
-    "uptimeMonth": "99.60%",
-    "uptimeYear": "98.61%",
+    "uptime": "99.39%",
+    "uptimeDay": "30.28%",
+    "uptimeWeek": "90.04%",
+    "uptimeMonth": "97.71%",
+    "uptimeYear": "98.46%",
     "time": 1564,
     "timeDay": 0,
     "timeWeek": 1295,
@@ -51,7 +51,7 @@
       "2026-10-03": 157,
       "2026-10-04": 727,
       "2026-11-11": 458,
-      "2026-12-28": 174
+      "2026-12-28": 1004
     }
   },
   {
@@ -79,17 +79,17 @@
     "url": "https://codeberg.org/Grammle/Grammle",
     "icon": "https://icons.duckduckgo.com/ip3/codeberg.org.ico",
     "slug": "grammle-auf-codeberg",
-    "status": "down",
-    "uptime": "99.59%",
-    "uptimeDay": "88.08%",
-    "uptimeWeek": "98.30%",
-    "uptimeMonth": "98.51%",
-    "uptimeYear": "99.05%",
+    "status": "up",
+    "uptime": "99.54%",
+    "uptimeDay": "30.47%",
+    "uptimeWeek": "90.07%",
+    "uptimeMonth": "96.61%",
+    "uptimeYear": "98.89%",
     "time": 2035,
-    "timeDay": 0,
-    "timeWeek": 1567,
-    "timeMonth": 1971,
-    "timeYear": 2287,
+    "timeDay": 1216,
+    "timeWeek": 1516,
+    "timeMonth": 1947,
+    "timeYear": 2285,
     "dailyMinutesDown": {
       "2026-01-04": 49,
       "2026-01-18": 144,
@@ -123,7 +123,7 @@
       "2026-09-11": 131,
       "2026-11-18": 530,
       "2026-12-04": 482,
-      "2026-12-28": 172
+      "2026-12-28": 1001
     }
   }
 ]
