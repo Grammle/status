@@ -6,7 +6,7 @@
     "slug": "grammle-de",
     "status": "up",
     "uptime": "99.33%",
-    "uptimeDay": "49.97%",
+    "uptimeDay": "70.42%",
     "uptimeWeek": "76.79%",
     "uptimeMonth": "94.66%",
     "uptimeYear": "98.20%",
@@ -79,13 +79,13 @@
     "url": "https://codeberg.org/Grammle/Grammle",
     "icon": "https://icons.duckduckgo.com/ip3/codeberg.org.ico",
     "slug": "grammle-auf-codeberg",
-    "status": "up",
+    "status": "down",
     "uptime": "99.54%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "90.07%",
     "uptimeMonth": "96.61%",
     "uptimeYear": "98.89%",
-    "time": 2035,
+    "time": 2037,
     "timeDay": 1250,
     "timeWeek": 1483,
     "timeMonth": 1927,
@@ -123,7 +123,8 @@
       "2026-09-11": 131,
       "2026-11-18": 530,
       "2026-12-04": 482,
-      "2026-12-28": 1001
+      "2026-12-28": 1001,
+      "2026-12-30": 0
     }
   }
 ]
